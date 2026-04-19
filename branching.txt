@@ -1,0 +1,6 @@
+prod (25.v4)
+
+Main -> develop -> feature branch (login, payment) 
+
+develop-> r26.v1 ()- prod(26.v1)-> issue-> hotfix branch(26.v1)
+dev
